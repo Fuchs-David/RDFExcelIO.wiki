@@ -4,6 +4,8 @@ This project aimes to provide Excel users with an easy to use extension, which e
 ## Test data
 Data used for testing this project is available on GitHub too: https://github.com/Fuchs-David/RDFExcelIO/tree/master/Test%20data.
 
+Test file test-data-netmetr.rdf, is a derivative of "Open Data - Export of measurement results January 2018" by CZ.NIC, used under CC BY 4.0 by David Fuchs.
+
 ## Installation guide
 ### Step 1
 Navigate to https://github.com/Fuchs-David/RDFExcelIO in your browser.
