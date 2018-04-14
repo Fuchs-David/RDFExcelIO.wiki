@@ -1,6 +1,9 @@
 # Wiki page of RDFExcelIO project
 This project aimes to provide Excel users with an easy to use extension, which enables them to import RDF data either from a file or a SPARQL endpoint and export data from Excel to an RDF file.
 
+## Test data
+Data used for testing this project is available on GitHub too: https://github.com/Fuchs-David/RDFExcelIO/tree/master/Test%20data.
+
 ## Installation guide
 ### Step 1
 Navigate to https://github.com/Fuchs-David/RDFExcelIO in your browser.
